@@ -82,4 +82,4 @@ This is a public showcase repo for the project. It does not contain the SkillGri
 
 Built by Swapnil Thite, a 2nd-year AI & DS student at DY Patil Institute of Technology, Pune.
 GitHub: https://github.com/thiteswapnil1212-hue
-Open source: 1 pull request merged into AFFiNE, 16 more in review.
+Open source: 1 pull request merged into AFFiNE, 15 more in review.
